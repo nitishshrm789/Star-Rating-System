@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Rating System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="rating-container">
+            <h1>Rate Your Experience</h1>
+            
+            <div class="star-rating" id="starRating">
+                <span class="star" data-value="1" title="Poor">★</span>
+                <span class="star" data-value="2" title="Fair">★</span>
+                <span class="star" data-value="3" title="Good">★</span>
+                <span class="star" data-value="4" title="Very Good">★</span>
+                <span class="star" data-value="5" title="Excellent">★</span>
+            </div>
+
+            <div class="rating-display">
+                <p class="rating-text">
+                    <span class="current-rating">0</span> / 5 
+                    <span class="rating-label"></span>
+                </p>
+                <p class="rating-message" id="ratingMessage"></p>
+            </div>
+
+            <button class="reset-btn" id="resetBtn">Reset Rating</button>
+
+            <div class="stats-section">
+                <h3>Rating Distribution</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-label">5 ★</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="stat5" style="width: 0%"></div>
+                        </div>
+                        <span class="stat-count" id="count5">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">4 ★</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="stat4" style="width: 0%"></div>
+                        </div>
+                        <span class="stat-count" id="count4">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">3 ★</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="stat3" style="width: 0%"></div>
+                        </div>
+                        <span class="stat-count" id="count3">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">2 ★</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="stat2" style="width: 0%"></div>
+                        </div>
+                        <span class="stat-count" id="count2">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">1 ★</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill" id="stat1" style="width: 0%"></div>
+                        </div>
+                        <span class="stat-count" id="count1">0</span>
+                    </div>
+                </div>
+                <p class="total-ratings">Total Ratings: <span id="totalRatings">0</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
